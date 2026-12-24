@@ -1,13 +1,13 @@
 # Newb x Blue Archive v1.5
 
-[Release](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases%2Flatest)
-[Downloads](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases)
-[License: MIT](https://www.google.com/search?q=LICENSE)
-
-
-
-
-
+[![Release](https://img.shields.io/github/v/release/Jkrouz1/newb-x-blue-archive?style=flat-square&label=version&color=38bdf8)](https://github.com/Jkrouz1/newb-x-blue-archive/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Jkrouz1/newb-x-blue-archive/total?style=flat-square&color=0ea5e9)](https://github.com/Jkrouz1/newb-x-blue-archive/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20RenderDragon-22c55e?style=flat-square)
+![Minecraft](https://img.shields.io/badge/minecraft-Bedrock%2026.70%2B-10b981?style=flat-square)
+![Shader](https://img.shields.io/badge/GLES-3.00%20%7C%20MB%20Loader-6366f1?style=flat-square)
+![MCPEDL](https://img.shields.io/badge/MCPEDL-Coming%20Soon-0ea5e9?style=flat-square)
+![CurseForge](https://img.shields.io/badge/CurseForge-Coming%20Soon-f97316?style=flat-square)
 
 **Creator:** Jkrouzt  
 **Version:** `1.5.0` (`min_engine_version`: `1.26.60`)  
@@ -17,7 +17,7 @@
 
 | Distribution | Status |
 |---|---|
-| **GitHub Releases** | [Download latest .mcpack](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases%2Flatest) |
+| **GitHub Releases** | [Download latest `.mcpack`](https://github.com/Jkrouz1/newb-x-blue-archive/releases/latest) |
 | **MCPEDL** | Coming soon *(replace with listing URL once approved)* |
 | **CurseForge** | Coming soon *(replace with listing URL once approved)* |
 
@@ -29,23 +29,23 @@ This is a source-first project. It is not a Java Edition shader port and does no
 
 | Day (Sanctum Beam) | Night (Sanctum Beam) |
 |---|---|
-|  |  |
+| ![Day sky and Sanctum beam](docs/previews/beam-day.jpg) | ![Night sky and Sanctum beam](docs/previews/beam-night.jpg) |
 
 | Sunrise | Sunset & Water |
 |---|---|
-|  |  |
+| ![Sunrise atmosphere](docs/previews/sunrise.jpg) | ![Sunset over reflective water](docs/previews/sunset%2Bwater.jpg) |
 
 | Cumulonimbus Clouds | Wet Surface Detail |
 |---|---|
-|  |  |
+| ![Towering cumulonimbus clouds](docs/previews/cumulonimbus.jpg) | ![Wet terrain reflection detail](docs/previews/wet-detail.jpg) |
 
 | Nether | The End (Iris Nebula) |
 |---|---|
-|  |  |
+| ![Nether volcanic lighting](docs/previews/nether.jpg) | ![The End Iris Nebula](docs/previews/theend.jpg) |
 
 | Raindrop Ripples | Thunderstorm |
 |---|---|
-|  |  |
+| ![Animated raindrop ripples](docs/previews/raindrops.gif) | ![Animated storm thunder](docs/previews/thunder.gif) |
 
 ## v1.5 highlights
 
@@ -150,7 +150,7 @@ These values are visual tuning controls, not device-independent performance guar
 
 Four standalone particle definitions are included under `dist/kivotos_pack/particles/`. Their texture assets are under `dist/kivotos_pack/textures/particle/`.
 
-See [docs/PARTICLE\_INTEGRATION.md](https://www.google.com/search?q=docs%2FPARTICLE_INTEGRATION.md) for identifiers and test commands.
+See [`docs/PARTICLE_INTEGRATION.md`](docs/PARTICLE_INTEGRATION.md) for identifiers and test commands.
 
 These definitions do **not** automatically replace vanilla firework rocket particles. Automatic integration requires a compatible behavior-pack/entity event or script hook, which is intentionally outside this resource pack.
 
@@ -211,6 +211,6 @@ Honest critique is welcome. Reports that distinguish reproducible bugs from pers
 - Blue Archive visual direction, integration, and project curation: **Jkrouzt**.
 - Inspiration from other shader projects is clean-room visual/technical inspiration only. No copyrighted Java Edition shader source is copied into this project.
 
-See [LICENSE](https://www.google.com/search?q=LICENSE) for the MIT license and attribution.
+See [`LICENSE`](LICENSE) for the MIT license and attribution.
 
 Blue Archive is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.
