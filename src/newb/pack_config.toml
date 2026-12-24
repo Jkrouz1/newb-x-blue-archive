@@ -1,26 +1,22 @@
-name = "Newb Classic"
-version = [0, 16, 57]
+name = "Newb x Blue Archive"
+version = [1, 5, 0]
 min_supported_mc_version = [1, 26, 60]
 description = '''
 §c%w
-§7- An enchanced vanilla shader for Minecraft!
+§7- Blue Archive-inspired mobile RenderDragon shader
 %v
-§3https://newb-shader.devendrn.com/
+§3Built by Jkrouzt
 ''' # %w = patch warning, %v = version
-authors = ["devendrn"]
+authors = ["Jkrouzt"]
 url = "https://newb-shader.devendrn.com/"
-uuid = "95f774cf-4afa-73e7-a21a-72146307b1d2" # Use https://www.uuidgenerator.net/version4
+uuid = "ec5cd470-e8d9-4f7f-a778-4f08c69ff53e" # Use https://www.uuidgenerator.net/version4
 materials = ["Actor", "ActorGlint", "ActorMultiTexture", "Clouds", "EndSky", "ItemInHandColor", "ItemInHandColorGlint", "ItemInHandTextured", "RenderChunk","Sky", "Stars", "SunMoon", "Weather"]
 
 [info] 
 copyright = '''
-Copyright © 2026 %a, and "Newb Shader" Contributors
-
-This compiled "Newb Shader" resource pack (source code: https://github.com/devendrn/newb-x-mcbe under MIT License) is licensed under CC BY-ND 4.0 (https://creativecommons.org/licenses/by-nd/4.0/). Redistribute only unmodified copies with proper attribution to "Newb Shader" and variant creators (if any). Do not distribute derivatives.
-
-You can compile the shader from source and distribute the result under your own terms (compatible with the MIT License).
-
-Contact (Discord Server): https://discord.gg/newb-community-844591537430069279
+Copyright (c) 2024 devendrn and Newb X MCBE contributors.
+Modifications and Blue Archive art direction by Jkrouzt (2026).
+The source project is distributed under the MIT License; see LICENSE.
 ''' # %a = authors
 credits = '''
 '''
@@ -76,12 +72,12 @@ description = '''
 No wave effects
 '''
 
-#[[subpack]]
-#define = "LITE"
-#materials = ["Sky", "RenderChunk", "Actor", "ActorGlint", "EndSky", "Clouds", "SunMoon", "Weather", "ItemInHandTextured", "ItemInHandColor", "ItemInHandColorGlint", "Stars"]
-#description = '''
-#Many effects disabled. A bit lighter!
-#'''
+[[subpack]]
+define = "LITE"
+materials = ["Sky", "RenderChunk", "Actor", "ActorGlint", "ActorMultiTexture", "EndSky", "Clouds", "SunMoon", "Weather", "ItemInHandTextured", "ItemInHandColor", "ItemInHandColorGlint", "Stars"]
+description = """
+LITE - reduced visual extras for lower-end phones
+"""
 
 [[subpack]]
 define = "DEFAULT"

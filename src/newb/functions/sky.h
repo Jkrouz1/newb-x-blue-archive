@@ -192,7 +192,7 @@ vec3 nlRenderShootingStar(vec3 viewDir, vec3 FOG_COLOR, float t) {
   t1 *= t1; t1 *= t1; t1 *= t1;
 
   // randomize size, rotation, add motion, add skew
-  float r = fract(sin(h0) * 43758.545313);
+  float r = nlHash12(vec2(h0, 17.17));
   float a = 6.2831*r;
   float cosa = cos(a);
   float sina = sin(a);

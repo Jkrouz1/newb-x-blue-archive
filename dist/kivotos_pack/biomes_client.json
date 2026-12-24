@@ -1,0 +1,68 @@
+{
+  "biomes": {
+    "default": {
+      "fog_identifier": "minecraft:fog_default",
+      "water_surface_color": "#38B6E8"
+    },
+    "desert": {
+      "fog_identifier": "ba:fog_desert",
+      "water_surface_color": "#45B8D8"
+    },
+    "desert_hills": {
+      "fog_identifier": "ba:fog_desert",
+      "water_surface_color": "#45B8D8"
+    },
+    "mesa": {
+      "fog_identifier": "ba:fog_desert",
+      "water_surface_color": "#4CA8C8"
+    },
+    "savanna": {
+      "fog_identifier": "ba:fog_desert",
+      "water_surface_color": "#4AB4D6"
+    },
+    "cherry_grove": {
+      "fog_identifier": "ba:fog_cherry",
+      "water_surface_color": "#58C0F0"
+    },
+    "ice_plains": {
+      "fog_identifier": "ba:fog_snowy",
+      "water_surface_color": "#3A9FD6"
+    },
+    "ice_plains_spikes": {
+      "fog_identifier": "ba:fog_snowy",
+      "water_surface_color": "#3A9FD6"
+    },
+    "cold_taiga": {
+      "fog_identifier": "ba:fog_snowy",
+      "water_surface_color": "#3A9FD6"
+    },
+    "frozen_river": {
+      "fog_identifier": "ba:fog_snowy",
+      "water_surface_color": "#3A9FD6"
+    },
+    "swampland": {
+      "fog_identifier": "ba:fog_swamp",
+      "water_surface_color": "#4C8C88"
+    },
+    "mangrove_swamp": {
+      "fog_identifier": "ba:fog_swamp",
+      "water_surface_color": "#468482"
+    },
+    "jungle": {
+      "fog_identifier": "ba:fog_swamp",
+      "water_surface_color": "#3EB4C2"
+    },
+    "ocean": {
+      "fog_identifier": "ba:fog_ocean",
+      "water_surface_color": "#2A9AD8"
+    },
+    "deep_ocean": {
+      "fog_identifier": "ba:fog_ocean",
+      "water_surface_color": "#1E7EC4"
+    },
+    "warm_ocean": {
+      "fog_identifier": "ba:fog_ocean",
+      "water_surface_color": "#32C6E8"
+    }
+  }
+}

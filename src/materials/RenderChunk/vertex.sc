@@ -59,19 +59,9 @@ void main() {
   vec3 bPos = fract(cPos);
   vec3 tiledCpos = fract(cPos*0.0625);
 
-  // bit 16 for dithering??
-  // bit 15-1 for texture mapping
-  // uvec2 a16 = uvec2(round(a_texcoord0 * 65535.0));
-  // vec2 uv0 = vec2((a16 & uvec2(32767u)) << uvec2(1)) / 65535.0;
-  // uv0 += (2.0*vec2((a16 & uvec2(32768u)) >> uvec2(15)) - 1.0) / 32768.0;
   vec2 uv0 = 2.0*a_texcoord0.xy;
   uv0 = fract(uv0) + ((floor(uv0)-0.5)/16384.0);
 
-  // bit 16 for dithering / mask tint
-  // bits 15-9 for ??
-  // bits 8-5 for x, bits 4-1 for y
-  // uvec2 a16 = uvec2(round(a_texcoord1 * 65535.0));
-  // vec2 uv1 = vec2(uvec2(a16.y >> 4u, a16.y) & uvec2(15u)) * vec2(0.06666667);
   vec2 uv1 = fract(a_texcoord1.y*vec2(256.0, 4096.0));
   vec2 lit = uv1*uv1;
 
@@ -184,7 +174,13 @@ void main() {
   v_texcoord0 = uv0;
   v_lightmapUV = uv1;
   v_color0 = color;
-  v_color1 = a_color0;
+  // Pass world-space XZ, wrapped time, and rainFactor via v_color1 when SEASONS is inactive
+  // so animated raindrop splash ripples work with zero varying.def.sc changes.
+  #if defined(SEASONS) && (defined(OPAQUE) || defined(ALPHA_TEST))
+    v_color1 = a_color0;
+  #else
+    v_color1 = vec4(mod(gPos.x, 64.0), mod(gPos.z, 64.0), mod(t, 120.0), env.underwater ? 0.0 : env.rainFactor);
+  #endif
   v_fog = fogColor;
 
   #else

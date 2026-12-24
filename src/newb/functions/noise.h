@@ -5,9 +5,15 @@
 
 // functions under [1] are from https://gist.github.com/patriciogonzalezvivo/670c22f3966e662d2f83
 
-// [1] hash function for noise (for highp only)
+// Dave Hoskins-style compact hash for mobile GLES precision stability.
+float nlHash12(vec2 p) {
+  vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+  p3 += dot(p3, p3.yzx + 33.33);
+  return fract((p3.x + p3.y) * p3.z);
+}
+
 float rand(highp vec2 n) {
-  return fract(sin(dot(n, vec2(12.9898, 4.1414))) * 43758.5453);
+  return nlHash12(n);
 }
 
 // 1D noise - used in plants,lantern wave
@@ -19,8 +25,8 @@ float noise1D(highp float x) {
 }
 
 // simpler rand
-float fastRand(vec2 n){
-  return fract(37.45*sin(dot(n, vec2(4.36, 8.28))));
+float fastRand(vec2 n) {
+  return nlHash12(n + vec2(19.19, 7.73));
 }
 
 // used by caustic

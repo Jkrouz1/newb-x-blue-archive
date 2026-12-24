@@ -22,7 +22,7 @@ vec3 glowDetectC(sampler2D tex, vec2 uv) {
 }
 
 vec3 glowDetectD(sampler2D tex, vec2 uv, vec2 offset, vec2 st) {
-  // edge fix. dont sample from outside bounds
+  // edge fix. dont lookup from outside bounds
   offset *= step(offset*st, vec2_splat(0.0));
 
   return glowDetectC(tex, uv+offset);

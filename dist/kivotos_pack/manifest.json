@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Newb x Blue Archive v1.5",
+    "description": "Jkrouzt's Blue Archive-inspired mobile RenderDragon shader. Single-pass terrain polish, wet-surface sheen, atmospheric lighting and optional LITE profile. Built on devendrn/newb-x-mcbe (MIT).",
+    "uuid": "f0f3b704-08f2-402b-af49-47731bda0957",
+    "version": [
+      1,
+      5,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e745c54e-b31c-445b-b10c-e38b2c6f22b2",
+      "version": [
+        1,
+        5,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Jkrouzt"
+    ],
+    "license": "MIT; includes and modifies devendrn/newb-x-mcbe"
+  }
+}

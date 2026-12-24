@@ -97,6 +97,13 @@ vec3 nlLighting(
     lum = luminance(light);
     light += (skycol.horizon + skycol.zenith)*(uv1.y/(1.0+lum));
 
+    // Low-cost albedo bounce approximation for shaded terrain.
+    // This is local single-pass color bleed, not screen-space or path-traced GI.
+    #ifdef NL_FAKE_GI_STRENGTH
+      float bounceMask = (1.0 - shadow) * (0.18 + 0.22 * uv1.y);
+      vec3 bounceColor = min(max(COLOR, vec3(0.0)), vec3(1.0));
+      light += bounceColor * NL_FAKE_GI_STRENGTH * bounceMask;
+    #endif
   }
 
   // torch light

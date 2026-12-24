@@ -8,6 +8,13 @@ vec3 colorCorrection(vec3 col) {
     col *= NL_EXPOSURE;
   #endif
 
+  // Gentle luminance pre-shoulder softens highlights before the ACES curve.
+  #ifdef NL_EMISSIVE_HALATION
+    float shoulderLum = luminance(max(col, vec3(0.0)));
+    float shoulder = 1.0 / (1.0 + max(shoulderLum - 1.0, 0.0) * 0.045);
+    col *= shoulder;
+  #endif
+
   // ref - https://64.github.io/tonemapping/
   #if NL_TONEMAP_TYPE == 3
     // extended reinhard tonemap

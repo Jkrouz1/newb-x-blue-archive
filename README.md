@@ -1,143 +1,176 @@
-# Newb X Legacy
+# Newb x Blue Archive v1.5
 
-**Newb X Legacy** is a RenderDragon successor to the legacy GLSL shader, [Newb Shader](https://github.com/devendrn/newb-shader-mcbe). It is an enhanced vanilla shader that focuses on being lightweight and having soft aesthetics. It supports Minecraft Bedrock 1.26+ (Windows/Android/iOS).
+**Creator:** Jkrouzt  
+**Project type:** Solo indie Minecraft Bedrock RenderDragon shader  
+**Target:** Android / GLES 3.00 / MB Loader-compatible RenderDragon environments
 
-<br>
+Newb x Blue Archive is a Blue Archive-inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
 
-![Screenshots](docs/screenshots.jpg "Newb X Legacy 15.47, MCBE 1.21.0")
+This is a source-first project. It is not a Java Edition shader port and does not contain copied copyrighted Java shader source.
 
-## Downloads
+## v1.5 highlights
 
-You can download the shader pack from [release page](https://github.com/devendrn/newb-x-mcbe/releases/latest).
+- Refined terrain micro-contrast using a low-cost world-anchored procedural signal.
+- Conservative albedo-based ambient bounce approximation for shaded terrain.
+- Cleaner highlight handling, localized emitter halation, and subtle distance haze.
+- Stronger wet-surface and water reflection sheen using existing RenderChunk reflection data.
+- Optional `LITE` subpack with expensive decorative effects disabled.
+- Mobile-safe Dave Hoskins-style hash for shared procedural noise and shooting-star variation.
+- Four optional Bedrock particle definitions for the included firework dust, spark, puff, and bokeh textures.
+- Preserved v1.4 sky art direction, Sanctum rings, Iris Nebula, biome fogs, puddle animation, ore glow, and held-item emissive lift.
 
-## Installation
+## Rendering model and honest limitations
 
-> [!NOTE]
-> Shaders are not officially supported on Minecraft Bedrock. The following are unofficial ways to load shaders. There are multiple ways to get it working. Start with the recommended method. If that doesn't work try the other method.
+The shader targets **single-pass RenderDragon GLES 3.00**. It uses the information available to the existing material shaders and does not add a deferred renderer or screen-space framebuffer pipeline.
 
-### Android
+| Effect | What this project provides | What it does not provide |
+|---|---|---|
+| Terrain detail | Subtle procedural micro-contrast | Displacement mapping or added geometry |
+| Ambient bounce | Local albedo-based fake-GI approximation | Path-traced or screen-space global illumination |
+| Water / wet ground | Reflection-data sheen and Fresnel-like weighting | Planar reflections or ray-traced reflections |
+| Emitter glow | Material-local soft shoulder and halation | Full-screen bloom or multi-resolution blur |
+| Tone mapping | Per-material ACES-style color correction | A separate full-screen color-grading pass |
+| Atmosphere | Existing distance fog, rain mist, and sky integration | Depth-buffer post-process aerial perspective |
+| Motion blur | Not implemented | True temporal motion blur |
+| Path tracing | Not implemented | Multi-pass path tracing or deferred framebuffers |
 
-| **Using MB Loader App** |
-|:-|
-| 1. Install [MB Loader App](https://play.google.com/store/apps/details?id=io.github.bambosan.mbloader) |
-| 2. Launch Minecraft from MB Loader. |
-| 2. Import the resource pack and activate it in global resources. |
+Effects are approximations chosen to fit the available single-pass pipeline and mobile GPUs.
 
-### Windows
+## Supported environment
 
-| **Using Wyvern Loader** |
-|:-|
-| 1. Download and setup Wyvern from [here](https://github.com/mcbegamerxx954/wyvern_releases/releases/latest) |
-| 2. Open Minecraft then click 'Inject' in Wyvern |
-| 3. Import the resource pack and activate it in global resources. |
+- Minecraft Bedrock Edition builds using the RenderDragon renderer.
+- Android devices where the installed Minecraft version and MB Loader combination can load custom RenderDragon material binaries.
+- GLES 3.00 / ESSL 300 shader materials.
+- Medium-to-high Android GPUs are the primary visual target. The `LITE` subpack reduces selected decorative shader work for lower-end phones.
 
-### Linux / Mac
-This method is for [mcpelauncher-manifest](https://minecraft-linux.github.io/).
+**Compatibility is version-dependent.** RenderDragon injection and material-loader support are not official universal Bedrock shader APIs. A successful import does not guarantee that every Minecraft release, device GPU, or MB Loader build will accept the same material binaries. Confirm compatibility against the exact Minecraft and MB Loader versions in use.
 
-| **Using MaterialBinLoader mod (Recommended): x86_64 arch** |
-|:-|
-| 1. Install [mcpelauncher-materialbinloader-mod](https://github.com/CrackedMatter/mcpelauncher-materialbinloader/releases/latest). |
-| 2. Import the resource pack and activate it in global resources. |
+## Installation (Android / MB Loader)
 
-| **Using shaders mod: x86_64, x86, arm64, arm arch** |
-|:-|
-| 1. Download [mcpelauncher-shadersmod](https://github.com/GameParrot/mcpelauncher-shadersmod/releases/latest). |
-| 2. Follow this [guide](https://faizul726.github.io/guides/shadersmodinstallation) to setup. |
+1. Make a backup of worlds and existing resource packs.
+2. Obtain a compiled `.mcpack` built for the target Android RenderDragon environment.
+3. Import the `.mcpack` into Minecraft.
+4. Launch Minecraft through the compatible MB Loader setup.
+5. Activate **Newb x Blue Archive v1.5** in Global Resources.
+6. Start with the default profile. If performance is insufficient, select the `LITE` subpack where exposed by the compiled pack.
+7. Test in a fresh copy of a world first. Check daylight, night, rain, water, caves, Nether, End, and held light sources.
 
+Do not combine multiple RenderDragon shader injectors unless their documentation explicitly supports that setup.
 
-### iOS
-Using shaders on iOS is not very straightforward and not recommended for beginners.
+## Building from source on Android / Termux
 
-| **Using Minecraft with Hynis** |
-|:-|
-| 1. Download Minecraft with Hynis IPA file from our [Discord server](https://discord.com/invite/newb-community-844591537430069279). |
-| 2. Sideload it with your preferred sideloading tool. |
-| 3. Import the resource pack and activate it in global resources. |
+The source tree follows the upstream Newb X MCBE build layout. The supplied v1.4 archive does not include the upstream `tool/` directory, although the upstream repository contains it. Restore that build helper before compiling.
 
-<br>
+Typical Termux workflow:
 
-## Building
-
-### Install dependencies
-- [Git](https://git-scm.com/)
-- [Python](https://www.python.org/) 3.11 or higher required
-- Python packages:
-  - [lazurite](https://veka0.github.io/lazurite/#installation) (Must be `v0.12.0`. Newer or older version may not be supported)
-  - [rich](https://rich.readthedocs.io/en/stable/introduction.html#installation) (Must be `v14+`)
-
-### Get source code
-```
-git clone https://github.com/devendrn/newb-x-mcbe/ -c core.symlinks=true
-cd newb-x-mcbe
-```
-
-### Install dependencies from requirements.txt
-*Skip if you already have installed those versions.*
-```
+```bash
+pkg update
+pkg install git python clang make
 python -m pip install -r requirements.txt
+
+# From the project root, fetch the upstream build helper.
+git clone --depth 1 https://github.com/devendrn/newb-x-mcbe.git /tmp/newb-x-mcbe-upstream
+cp -a /tmp/newb-x-mcbe-upstream/tool ./tool
+rm -rf /tmp/newb-x-mcbe-upstream
+
+# Set up shaderc and material data.
+bash build.sh setup
+
+# Compile the main Android material set.
+bash build.sh mats -p android -m Actor ActorGlint ActorMultiTexture Clouds EndSky ItemInHandColor ItemInHandColorGlint ItemInHandTextured RenderChunk Sky Stars SunMoon Weather
+
+# For a focused RenderChunk iteration:
+bash build.sh mats -p android -m RenderChunk
 ```
 
-### Setup build environment
-> [!NOTE]
-> On Windows, run `.\build.bat` instead of `./build.sh` for all following commands.
+Use the exact upstream `lazurite` version pinned by `requirements.txt` and the tool's setup instructions. Do not substitute arbitrary shader compiler versions without checking the upstream build requirements.
+
+The source pack metadata is in `src/newb/pack_config.toml`. The manually curated distributable pack structure is in `dist/kivotos_pack/`.
+
+## Performance and tuning
+
+- Start with default settings, then reduce render distance before changing shader source.
+- Use `LITE` on devices that show sustained frame-time spikes or thermal throttling.
+- Avoid stacking multiple resource packs that modify the same RenderDragon materials.
+- Test rain and water separately; wet-surface effects are most visible on exposed horizontal surfaces.
+- Keep texture resolution and particle counts conservative when adding optional effects.
+- Compare performance after the device reaches a stable temperature, not only during the first minute.
+
+Relevant controls are in `src/newb/config.h`:
+
+- `NL_TERRAIN_MICRO_CONTRAST`
+- `NL_FAKE_GI_STRENGTH`
+- `NL_WET_SPECULAR_STRENGTH`
+- `NL_EMISSIVE_HALATION`
+- `NL_AERIAL_PERSPECTIVE`
+- `LITE` compile-time subpack
+
+These values are visual tuning controls, not device-independent performance guarantees.
+
+## Optional firework particle effects
+
+Four standalone particle definitions are included under `dist/kivotos_pack/particles/`. Their texture assets are under `dist/kivotos_pack/textures/particle/`.
+
+See [`docs/PARTICLE_INTEGRATION.md`](docs/PARTICLE_INTEGRATION.md) for identifiers and test commands.
+
+These definitions do **not** automatically replace vanilla firework rocket particles. Automatic integration requires a compatible behavior-pack/entity event or script hook, which is intentionally outside this resource pack.
+
+## Project structure
+
+```text
+src/
+  materials/          RenderDragon material shader sources
+  newb/               Shared shader functions and configuration
+dist/
+  kivotos_pack/       Resource-pack layout and curated assets
+docs/
+  PARTICLE_INTEGRATION.md
+README.md
+CHANGELOG.md
+LICENSE
 ```
-./build.sh setup
-```
-This will download shaderc binary and material data required to build shader.
 
-<br>
+## AI use and creative accountability
 
-### Compile specific shader materials
-```
-./build.sh mats
-```
-Compiled material.bin files will be inside `build/<platform>/`
+This project uses AI assistance transparently. AI assistance does not replace the creator's direction, review, or responsibility.
 
-**Command usage:**
-```
-usage: build mats [-h] [-p {android,windows,ios,multiplatform}] [-m M [M ...]] [-s S]
+**Human-directed, curated, and performed by Jkrouzt**
+- Blue Archive-inspired art direction, visual priorities, and final design choices.
+- Selection and tuning of the palette, weather, sky, lighting, and atmosphere.
+- Creation and curation of the authentic in-game `pack_icon.png`.
+- Android in-game testing and visual tuning performed by the creator.
+- Termux build workflow, integration decisions, source review, and release curation.
 
-options:
-  -h, --help            show this help message and exit
-  -p {android,windows,multiplatform,ios}
-                        build profile
-  -m M [M ...]          build materials (eg: Sky)
-  -s S                  subpack config to use (eg: NO_WAVE)
-```
+**AI-assisted**
+- Shader-math exploration and GLSL iteration.
+- Debugging suggestions, compatibility review, and documentation drafting.
+- Refactoring proposals and static validation support.
 
-### Compile and build full shader pack
-```
-./build.sh pack
-```
+**AI-generated or procedurally generated**
+- Optional `textures/particle/ba_firework_*.png` particle artwork may include AI-generated sprite assets.
+- Procedural shader patterns, noise, sky structures, and other generated visual elements are produced mathematically by shader code.
 
-The final mcpack will be inside `build/`.
+AI-assisted changes are subject to human review. A static source check is not the same as a successful device build or in-game validation. Testing claims are limited to the tests actually performed and recorded for a release.
 
-**Command usage:**
-```
-usage: build pack [-h] [-p {android,windows,ios,multiplatform}] [--no-zip] [--no-label] [-v V]
+## Bug reports and critique
 
-options:
-  -h, --help            show this help message and exit
-  -p {android,windows,multiplatform,ios}
-                        build profile
-  --no-zip              don't make archive
-  --no-label            don't label materials
-  -v V                  version number eg: 17
-```
+Please include:
 
-> [!TIP]
-> If you want to customize pack name, author, version and other details, you can do so in `src/newb/pack_config.toml`.
+- Minecraft Bedrock version and Android version.
+- Device model and GPU, if known.
+- MB Loader version and launch/injection method.
+- Whether the default or `LITE` profile is active.
+- Steps to reproduce, expected result, actual result, and screenshots or short recordings where possible.
+- Whether the issue occurs in a clean world with other resource packs disabled.
 
-<br>
+Honest critique is welcome. Reports that distinguish reproducible bugs from personal visual preference are especially useful.
 
-## Development
+## Credits and license
 
-Clangd can be used to get code completion and error checks for source files inside include/newb. Fake bgfx header and clangd config are provided for the same.
-- **Neovim**: Install clangd LSP.
-- **VSCode**: Install [vscode-clangd](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd) extension.
+- Original shader framework: [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe), MIT License.
+- Blue Archive visual direction, integration, and project curation: **Jkrouzt**.
+- Inspiration from other shader projects is clean-room visual/technical inspiration only. No copyrighted Java Edition shader source is copied into this project.
 
-## License
+See [`LICENSE`](LICENSE) for the MIT license and attribution.
 
-**Source Code:** The "Newb Shader" source code is licensed under the MIT License. You are free to modify, distribute, and create derivative works based on the source code.
-
-**Compiled Resource Packs (`.mcpack` files):** The compiled resource packs distributed by the "Newb Shader" project and its variant creators are copyrighted works with restrictions. See the `COPYRIGHT.txt` file within each resource pack for more information.
+Blue Archive is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.

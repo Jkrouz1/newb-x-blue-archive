@@ -14,3 +14,9 @@ copy.sh
 
 # eol
 * text=lf
+
+# Local build environment & outputs
+tool/
+build/
+dist/*.mcpack
+*.zip
