@@ -1,12 +1,51 @@
 # Newb x Blue Archive v1.5
 
+[Release](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases%2Flatest)
+[Downloads](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases)
+[License: MIT](https://www.google.com/search?q=LICENSE)
+
+
+
+
+
+
 **Creator:** Jkrouzt  
+**Version:** `1.5.0` (`min_engine_version`: `1.26.60`)  
 **Project type:** Solo indie Minecraft Bedrock RenderDragon shader  
-**Target:** Android / GLES 3.00 / MB Loader-compatible RenderDragon environments
+**Target:** Android / GLES 3.00 / MB Loader-compatible RenderDragon environments  
+**Tags:** `minecraft-bedrock` · `renderdragon` · `shader` · `mcpe` · `android` · `gles-300` · `mb-loader` · `newb-shader` · `blue-archive` · `anime-sky`
+
+| Distribution | Status |
+|---|---|
+| **GitHub Releases** | [Download latest .mcpack](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FJkrouz1%2Fnewb-x-blue-archive%2Freleases%2Flatest) |
+| **MCPEDL** | Coming soon *(replace with listing URL once approved)* |
+| **CurseForge** | Coming soon *(replace with listing URL once approved)* |
 
 Newb x Blue Archive is a Blue Archive-inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
 
 This is a source-first project. It is not a Java Edition shader port and does not contain copied copyrighted Java shader source.
+
+## Previews
+
+| Day (Sanctum Beam) | Night (Sanctum Beam) |
+|---|---|
+|  |  |
+
+| Sunrise | Sunset & Water |
+|---|---|
+|  |  |
+
+| Cumulonimbus Clouds | Wet Surface Detail |
+|---|---|
+|  |  |
+
+| Nether | The End (Iris Nebula) |
+|---|---|
+|  |  |
+
+| Raindrop Ripples | Thunderstorm |
+|---|---|
+|  |  |
 
 ## v1.5 highlights
 
@@ -111,7 +150,7 @@ These values are visual tuning controls, not device-independent performance guar
 
 Four standalone particle definitions are included under `dist/kivotos_pack/particles/`. Their texture assets are under `dist/kivotos_pack/textures/particle/`.
 
-See [`docs/PARTICLE_INTEGRATION.md`](docs/PARTICLE_INTEGRATION.md) for identifiers and test commands.
+See [docs/PARTICLE\_INTEGRATION.md](https://www.google.com/search?q=docs%2FPARTICLE_INTEGRATION.md) for identifiers and test commands.
 
 These definitions do **not** automatically replace vanilla firework rocket particles. Automatic integration requires a compatible behavior-pack/entity event or script hook, which is intentionally outside this resource pack.
 
@@ -124,6 +163,7 @@ src/
 dist/
   kivotos_pack/       Resource-pack layout and curated assets
 docs/
+  previews/           In-game screenshots and animated GIFs
   PARTICLE_INTEGRATION.md
 README.md
 CHANGELOG.md
@@ -171,6 +211,6 @@ Honest critique is welcome. Reports that distinguish reproducible bugs from pers
 - Blue Archive visual direction, integration, and project curation: **Jkrouzt**.
 - Inspiration from other shader projects is clean-room visual/technical inspiration only. No copyrighted Java Edition shader source is copied into this project.
 
-See [`LICENSE`](LICENSE) for the MIT license and attribution.
+See [LICENSE](https://www.google.com/search?q=LICENSE) for the MIT license and attribution.
 
 Blue Archive is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.
