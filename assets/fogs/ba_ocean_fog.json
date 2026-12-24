@@ -1,0 +1,22 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "ba:fog_ocean"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 0.76,
+        "fog_end": 1.0,
+        "fog_color": "#A7D4F5",
+        "render_distance_type": "render"
+      },
+      "water": {
+        "fog_start": 1.0,
+        "fog_end": 54.0,
+        "fog_color": "#2682B8",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}
