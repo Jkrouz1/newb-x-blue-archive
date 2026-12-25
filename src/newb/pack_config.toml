@@ -8,7 +8,7 @@ description = '''
 §3Built by Jkrouzt
 ''' # %w = patch warning, %v = version
 authors = ["Jkrouzt", "devendrn"]
-url = "https://github.com/Jkrouz1/newb-x-blue-archive"
+url = "https://github.com/Jkrouz1/newb-x-skyhalo"
 uuid = "ec5cd470-e8d9-4f7f-a778-4f08c69ff53e" # Use https://www.uuidgenerator.net/version4
 materials = ["Actor", "ActorGlint", "ActorMultiTexture", "Clouds", "EndSky", "ItemInHandColor", "ItemInHandColorGlint", "ItemInHandTextured", "RenderChunk","Sky", "Stars", "SunMoon", "Weather"]
 

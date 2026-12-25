@@ -1,7 +1,7 @@
 # Newb x Skyhalo v1.5
 
-[![Release](https://img.shields.io/github/v/release/Jkrouz1/newb-x-blue-archive?style=flat-square&label=version&color=38bdf8)](https://github.com/Jkrouz1/newb-x-blue-archive/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Jkrouz1/newb-x-blue-archive/total?style=flat-square&color=0ea5e9)](https://github.com/Jkrouz1/newb-x-blue-archive/releases)
+[![Release](https://img.shields.io/github/v/release/Jkrouz1/newb-x-skyhalo?style=flat-square&label=version&color=38bdf8)](https://github.com/Jkrouz1/newb-x-skyhalo/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Jkrouz1/newb-x-skyhalo/total?style=flat-square&color=0ea5e9)](https://github.com/Jkrouz1/newb-x-skyhalo/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Android%20%7C%20RenderDragon-22c55e?style=flat-square)
 ![Minecraft](https://img.shields.io/badge/minecraft-Bedrock%2026.70%2B-10b981?style=flat-square)
@@ -17,7 +17,7 @@
 
 | Distribution | Status |
 |---|---|
-| **GitHub Releases** | [Download latest `.mcpack`](https://github.com/Jkrouz1/newb-x-blue-archive/releases/latest) |
+| **GitHub Releases** | [Download latest `.mcpack`](https://github.com/Jkrouz1/newb-x-skyhalo/releases/latest) |
 | **MCPEDL** | Coming soon *(replace with listing URL once approved)* |
 | **CurseForge** | Coming soon *(replace with listing URL once approved)* |
 
