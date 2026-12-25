@@ -213,4 +213,3 @@ Honest critique is welcome. Reports that distinguish reproducible bugs from pers
 
 See [`LICENSE`](LICENSE) for the MIT license and attribution.
 
-Skyhalo is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.
