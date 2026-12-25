@@ -13,7 +13,7 @@
 **Version:** `1.5.0` (`min_engine_version`: `1.26.60`)  
 **Project type:** Solo indie Minecraft Bedrock RenderDragon shader  
 **Target:** Android / GLES 3.00 / MB Loader-compatible RenderDragon environments  
-**Tags:** `minecraft-bedrock` · `renderdragon` · `shader` · `mcpe` · `android` · `gles-300` · `mb-loader` · `newb-shader` · `blue-archive` · `anime-sky`
+**Tags:** `minecraft-bedrock` · `renderdragon` · `shader` · `mcpe` · `android` · `gles-300` · `mb-loader` · `newb-shader` · `skyhalo` · `anime-sky`
 
 | Distribution | Status |
 |---|---|
@@ -21,7 +21,7 @@
 | **MCPEDL** | Coming soon *(replace with listing URL once approved)* |
 | **CurseForge** | Coming soon *(replace with listing URL once approved)* |
 
-Newb x Skyhalo is a Blue Archive-inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
+Newb x Skyhalo is a Anime-sky & halo inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
 
 This is a source-first project. It is not a Java Edition shader port and does not contain copied copyrighted Java shader source.
 
@@ -175,7 +175,7 @@ LICENSE
 This project uses AI assistance transparently. AI assistance does not replace the creator's direction, review, or responsibility.
 
 **Human-directed, curated, and performed by Jkrouzt**
-- Blue Archive-inspired art direction, visual priorities, and final design choices.
+- Anime-sky & halo inspired art direction, visual priorities, and final design choices.
 - Selection and tuning of the palette, weather, sky, lighting, and atmosphere.
 - Creation and curation of the authentic in-game `pack_icon.png`.
 - Android in-game testing and visual tuning performed by the creator.
@@ -208,9 +208,9 @@ Honest critique is welcome. Reports that distinguish reproducible bugs from pers
 ## Credits and license
 
 - Original shader framework: [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe), MIT License.
-- Blue Archive visual direction, integration, and project curation: **Jkrouzt**.
+- Skyhalo visual direction, integration, and project curation: **Jkrouzt**.
 - Inspiration from other shader projects is clean-room visual/technical inspiration only. No copyrighted Java Edition shader source is copied into this project.
 
 See [`LICENSE`](LICENSE) for the MIT license and attribution.
 
-Blue Archive is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.
+Skyhalo is the property of its respective rights holders. This is an independent fan-made project and is not affiliated with or endorsed by Yostar or Nexon.

@@ -2,7 +2,7 @@
 #define NL_CONFIG_H
 
 /*
-  NEWB X BLUE ARCHIVE v1.5 by Jkrouzt (MIT base: devendrn/newb-x-mcbe)
+  NEWB X SKYHALO v1.5 by Jkrouzt (MIT base: devendrn/newb-x-mcbe)
   Clean-room techniques adapted for single-pass RenderDragon (GLES 3.00) mobile GPUs:
    - Bliss & Photon: Beer-powder cumulus lighting, dual-lobe HG phase, cirrus layer, bright HDR whites
    - BSL & Derivative: Exponential horizon fog gradient, purplish storm lightning calibration
@@ -12,7 +12,7 @@
    - Sanctum: 14+ asymmetrical ripple rings + 4+ vast expanding overhead sub-rings + breathing beam
 */
 
-/* Color correction - bright slice-of-life Blue Archive clarity */
+/* Color correction - bright slice-of-life Skyhalo clarity */
 #define NL_TONEMAP_TYPE 4
 #define NL_GAMMA 1.10
 #define NL_EXPOSURE 1.12
@@ -61,11 +61,11 @@
 #define NL_SKY_VOID_DARKNESS   0.35
 #define NL_SKY_RAIN_MIX_FACTOR 0.92
 
-/* Sky colors - radiant Blue Archive azure + dreamy lavender sunset */
+/* Sky colors - radiant Skyhalo azure + dreamy lavender sunset */
 #define NL_DAWN_ZENITH_COL   vec3(0.18,0.28,0.72) // dreamy periwinkle-indigo
 #define NL_DAWN_HORIZON_COL  vec3(0.95,0.76,1.08) // pastel lavender-lilac
 #define NL_DAWN_EDGE_COL     vec3(1.24,0.96,1.12) // soft blush-cream rim
-#define NL_DAY_ZENITH_COL    vec3(0.16,0.72,1.94) // radiant Blue Archive azure
+#define NL_DAY_ZENITH_COL    vec3(0.16,0.72,1.94) // radiant Skyhalo azure
 #define NL_DAY_HORIZON_COL   vec3(0.92,1.56,2.14) // airy slice-of-life horizon
 #define NL_DAY_EDGE_COL      vec3(1.22,1.66,1.96) // bright pale-cyan rim
 #define NL_NIGHT_ZENITH_COL  vec3(0.01,0.035,0.11)

@@ -92,7 +92,7 @@ void main() {
     diffuse.a = 1.0;
   #endif
 
-  // Crisp shadow contrast with cool Blue Archive indigo shadow tint
+  // Crisp shadow contrast with cool Skyhalo indigo shadow tint
   float lightLum = dot(color.rgb, vec3(0.299, 0.587, 0.114));
   float openSky = smoothstep(0.08, 0.85, v_lightmapUV.y);
   // Strict rain skylight mask so underground/cave water & stone never get raindrop splashes

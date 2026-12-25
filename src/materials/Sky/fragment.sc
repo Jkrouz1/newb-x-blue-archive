@@ -10,7 +10,7 @@
   uniform vec4 FogColor;
   uniform vec4 FogAndDistanceControl;
 
-  // Kivotos BA Shader v0.8 feature toggles (clean-room GLES 3.00 single-pass)
+  // Newb x Skyhalo v0.8 feature toggles (clean-room GLES 3.00 single-pass)
   #define BA_KAPPA_ATMOS
   #define BA_CIRRUS_LAYER
   #define BA_SKY_CLOUDS
@@ -178,7 +178,7 @@
     float sunLit = clamp(lightStep * 0.62 + opticalDepth * 0.28 + powder * 0.24, 0.0, 1.0);
     float dusk = pow(clamp(1.0 - abs(dayFactor * 2.0 - 1.0), 0.0, 1.0), 1.35);
 
-    vec3 dayHi   = vec3(1.56, 1.59, 1.64); // balanced bright Blue Archive white under ACES
+    vec3 dayHi   = vec3(1.56, 1.59, 1.64); // balanced bright Skyhalo white under ACES
     vec3 dayLo   = vec3(0.90, 1.14, 1.48); // airy sky-blue underside
     vec3 duskHi  = vec3(0.96, 0.80, 1.04); // pastel lilac-pearl rim
     vec3 duskLo  = vec3(0.26, 0.32, 0.58); // cool slate-indigo base
@@ -227,7 +227,7 @@
     float core = smoothstep(0.56, 0.92, n1) * band;
 
     vec3 colOuter = vec3(0.10, 0.30, 0.84); // deep sapphire-cobalt
-    vec3 colCyan  = vec3(0.18, 0.82, 1.00); // luminous Blue Archive cyan
+    vec3 colCyan  = vec3(0.18, 0.82, 1.00); // luminous Skyhalo cyan
     vec3 colLav   = vec3(0.52, 0.44, 0.96); // soft pastel lavender
 
     vec3 neb = mix(colOuter, colCyan, smoothstep(0.30, 0.78, n2));

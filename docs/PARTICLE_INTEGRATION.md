@@ -1,4 +1,4 @@
-# Blue Archive firework particles
+# Skyhalo firework particles
 
 The resource pack includes four standalone Bedrock client-particle definitions:
 

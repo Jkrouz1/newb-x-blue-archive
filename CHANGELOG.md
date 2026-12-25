@@ -13,7 +13,7 @@
 - Mobile-friendly Dave Hoskins-style hash in shared procedural noise and shooting-star variation.
 
 ### Changed
-- Slightly reduced global exposure for more balanced bright areas while preserving the Blue Archive palette.
+- Slightly reduced global exposure for more balanced bright areas while preserving the Skyhalo palette.
 - Updated pack metadata to v1.5.0, author Jkrouzt, fresh manifest UUIDs, and a matching minimum engine version.
 - Replaced generic upstream README content with project-specific installation, build, performance, support, and AI disclosure documentation.
 - Preserved v1.4 sky, weather, fog, nebula, puddle, glow, and held-item visual systems.

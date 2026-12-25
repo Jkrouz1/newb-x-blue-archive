@@ -69,7 +69,7 @@ $input v_texcoord0, v_posTime
     float bn2 = baIrisFbm(bandUV * 2.15 - flow * 1.3 + vec2(6.4, 3.2));
     float bandDens = smoothstep(0.30, 0.84, bn1 * 0.62 + bn2 * 0.45) * bandEnv;
     vec3 bOuter = vec3(0.06, 0.18, 0.52); // deep cobalt
-    vec3 bCyan  = vec3(0.14, 0.64, 0.94); // luminous Blue Archive cyan
+    vec3 bCyan  = vec3(0.14, 0.64, 0.94); // luminous Skyhalo cyan
     vec3 bLav   = vec3(0.40, 0.34, 0.82); // soft lavender
     vec3 bandCol = mix(bOuter, bCyan, smoothstep(0.32, 0.78, bn2));
     bandCol = mix(bandCol, bLav, smoothstep(0.56, 0.90, bn1) * 0.48);
