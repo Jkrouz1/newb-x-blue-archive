@@ -1,9 +1,9 @@
-name = "Newb x Blue Archive"
+name = "Newb x Skyhalo"
 version = [1, 5, 0]
 min_supported_mc_version = [1, 26, 60]
 description = '''
 §c%w
-§7- Blue Archive-inspired mobile RenderDragon shader
+§7- Anime-sky & halo inspired mobile RenderDragon shader
 %v
 §3Built by Jkrouzt
 ''' # %w = patch warning, %v = version
@@ -15,7 +15,7 @@ materials = ["Actor", "ActorGlint", "ActorMultiTexture", "Clouds", "EndSky", "It
 [info] 
 copyright = '''
 Copyright (c) 2024 devendrn and Newb X MCBE contributors.
-Modifications and Blue Archive art direction by Jkrouzt (2026).
+Modifications and Skyhalo art direction by Jkrouzt (2026).
 The source project is distributed under the MIT License; see LICENSE.
 ''' # %a = authors
 credits = '''

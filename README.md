@@ -1,4 +1,4 @@
-# Newb x Blue Archive v1.5
+# Newb x Skyhalo v1.5
 
 [![Release](https://img.shields.io/github/v/release/Jkrouz1/newb-x-blue-archive?style=flat-square&label=version&color=38bdf8)](https://github.com/Jkrouz1/newb-x-blue-archive/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Jkrouz1/newb-x-blue-archive/total?style=flat-square&color=0ea5e9)](https://github.com/Jkrouz1/newb-x-blue-archive/releases)
@@ -21,7 +21,7 @@
 | **MCPEDL** | Coming soon *(replace with listing URL once approved)* |
 | **CurseForge** | Coming soon *(replace with listing URL once approved)* |
 
-Newb x Blue Archive is a Blue Archive-inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
+Newb x Skyhalo is a Blue Archive-inspired visual direction built on the MIT-licensed [`devendrn/newb-x-mcbe`](https://github.com/devendrn/newb-x-mcbe) RenderDragon shader source. The project focuses on bright azure skies, lavender dusk, cinematic weather, calm night skies, richer terrain lighting, reflective rain surfaces, and a mobile-conscious rendering budget.
 
 This is a source-first project. It is not a Java Edition shader port and does not contain copied copyrighted Java shader source.
 
@@ -90,7 +90,7 @@ Effects are approximations chosen to fit the available single-pass pipeline and 
 2. Obtain a compiled `.mcpack` built for the target Android RenderDragon environment.
 3. Import the `.mcpack` into Minecraft.
 4. Launch Minecraft through the compatible MB Loader setup.
-5. Activate **Newb x Blue Archive v1.5** in Global Resources.
+5. Activate **Newb x Skyhalo v1.5** in Global Resources.
 6. Start with the default profile. If performance is insufficient, select the `LITE` subpack where exposed by the compiled pack.
 7. Test in a fresh copy of a world first. Check daylight, night, rain, water, caves, Nether, End, and held light sources.
 
